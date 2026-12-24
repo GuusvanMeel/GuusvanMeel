@@ -4,6 +4,8 @@ I'm an **IT student at Fontys University of Applied Sciences**, with a main focu
 
 Most of my experience is in programming and web development, but I also like exploring other areas of IT such as **frontend development, UI design and (VR) game development**.
 
+https://portfoliov2-brown-theta.vercel.app/
+
 ## 🛠️ Tech
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat\&logo=typescript\&logoColor=white)
